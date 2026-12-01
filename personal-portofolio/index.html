@@ -1,299 +1,535 @@
+
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Maulana Hanif - Software Engineering Student, Web Developer, and Digital Product Enthusiast.">
+
     <title>Maulana Hanif | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo">MH.dev</div>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-        </ul>
-    </nav>
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
 
-    <section class="hero">
+            <a href="#" class="logo">MH<span>.dev</span></a>
 
-        <div>
-            <div class="badge">🚀 Available for Collaboration</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
 
-            <h1>Hi, I'm <span>Maulana Hanif</span></h1>
+            <div class="nav-actions">
+                <button class="theme-toggle neumorphic"
+                    id="themeToggle"
+                    aria-label="Switch to dark mode"
+                    title="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
 
-            <p>
-                Mahasiswa Rekayasa Perangkat Lunak yang fokus pada web development,
-                UI modern, dan membangun produk digital yang berguna.
-                Saya suka membuat sistem yang clean, modern, dan impactful.
-            </p>
+                <a href="#contact" class="nav-contact">
+                    Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
 
-            <div class="btn-wrap">
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to Opportunities
+                </div>
+
+                <p class="eyebrow">HELLO, I'M</p>
+
+                <h1>
+                    Maulana <span>Hanif.</span>
+                </h1>
+
+                <h2 class="hero-role">
+                    Software Engineering Student
+                </h2>
+
+                <p class="hero-description">
+                    Saya adalah mahasiswa Teknologi Rekayasa Perangkat Lunak
+                    yang memiliki ketertarikan pada software engineering,
+                    web development, dan pengembangan produk digital.
+                    Saya senang membangun solusi yang fungsional,
+                    terstruktur, dan memberikan manfaat.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="mailto:maulanahanif1167@email.com" class="btn btn-primary">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Contact Me
+                    </a>
+
+                    <a href="https://github.com/Molll16"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-secondary">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/maulana-hanif-66872031a/"
+                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://instagram.com/ull.nip_"
+                        target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://github.com/Molll16"
+                        target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE CARD -->
+            <div class="hero-profile reveal">
+
+                <div class="profile-card neumorphic">
+
+                    <div class="profile-image">
+                        <img src="foto/me.jpeg" alt="Foto Maulana Hanif">
+                    </div>
+
+                    <h3>Maulana Hanif</h3>
+                    <p class="profile-role">TRPL Student · Software Engineering</p>
+
+                    <div class="profile-divider"></div>
+
+                    <div class="profile-details">
+
+                        <div class="profile-detail">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span>Location</span>
+                                <strong>Batam, Indonesia</strong>
+                            </div>
+                        </div>
+
+                        <div class="profile-detail">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <span>Education</span>
+                                <strong>Politeknik Negeri Batam</strong>
+                            </div>
+                        </div>
+
+                        <div class="profile-detail">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div>
+                                <span>Focus</span>
+                                <strong>Web Development</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-footer">
+                        <span>Currently Learning</span>
+                        <span class="learning-tag">Software Engineering</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section container" id="about">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">GET TO KNOW ME</span>
+                <h2>About <span>Me</span></h2>
+                <p>Kenali saya lebih dekat, perjalanan pendidikan, dan latar belakang saya.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <article class="about-card neumorphic reveal">
+
+                    <div class="card-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <h3>A Little About Me</h3>
+
+                    <p>
+                        Saya memiliki minat besar dalam dunia software engineering,
+                        terutama pengembangan website modern dan sistem informasi.
+                        Melalui berbagai project, saya terus mengembangkan kemampuan
+                        dalam merancang, membangun, dan mengembangkan aplikasi.
+
+                        <br><br>
+
+                        Saya percaya bahwa proses belajar terbaik adalah dengan
+                        membangun sesuatu secara langsung, menyelesaikan masalah,
+                        dan terus mengevaluasi hasil pekerjaan.
+                    </p>
+
+                </article>
+
+
+                <article class="about-card neumorphic reveal">
+
+                    <div class="card-icon">
+                        <i class="fa-solid fa-address-card"></i>
+                    </div>
+
+                    <h3>Personal Information</h3>
+
+                    <div class="info-list">
+
+                        <div class="info-item">
+                            <span>Email</span>
+                            <strong>maulanahanif1167@email.com</strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Location</span>
+                            <strong>Batam, Kepulauan Riau</strong>
+                        </div>
+
+                        <div class="info-item">
+                            <span>Major</span>
+                            <strong>Teknologi Rekayasa Perangkat Lunak</strong>
+                        </div>
+
+                        <button class="education-toggle" id="educationToggle"
+                            aria-expanded="false"
+                            aria-controls="educationContent">
+
+                            <span>
+                                <i class="fa-solid fa-graduation-cap"></i>
+                                Education History
+                            </span>
+
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+
+                        </button>
+
+                        <div class="education-content" id="educationContent" hidden>
+
+                            <div class="education-item">
+                                <span class="education-year">2025 - Present</span>
+                                <strong>Politeknik Negeri Batam</strong>
+                                <small>Teknologi Rekayasa Perangkat Lunak</small>
+                            </div>
+
+                            <div class="education-item">
+                                <span class="education-year">2022 - 2025</span>
+                                <strong>SMAIT Imam Syafi'i</strong>
+                                <small>Senior High School</small>
+                            </div>
+
+                            <div class="education-item">
+                                <span class="education-year">2019 - 2022</span>
+                                <strong>SMPIT Imam Syafi'i</strong>
+                                <small>Junior High School</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">MY WORK</span>
+                <h2>Featured <span>Projects</span></h2>
+                <p>Beberapa project yang pernah saya kerjakan dalam perjalanan belajar dan pengembangan software.</p>
+            </div>
+
+            <div class="project-slider reveal">
+
+                <button class="slider-btn prev"
+                    id="prevSlide"
+                    aria-label="Previous project">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="slides">
+
+                    <article class="project-slide active">
+
+                        <div class="project-image">
+                            <img src="foto/CCSO.png" alt="Security Dashboard project">
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">PBL PROJECT</span>
+
+                            <h3>Security Dashboard</h3>
+
+                            <p>
+                                Dashboard monitoring keamanan berbasis Laravel
+                                yang terintegrasi dengan Wazuh untuk memantau
+                                aktivitas dan kondisi keamanan sistem.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Laravel</span>
+                                <span>MySQL</span>
+                                <span>Wazuh</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-slide">
+
+                        <div class="project-image">
+                            <img src="foto/moneytracker.png" alt="Money Tracker project">
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">PERSONAL PROJECT</span>
+
+                            <h3>Money Tracker</h3>
+
+                            <p>
+                                Aplikasi pengelolaan keuangan pribadi untuk
+                                mencatat pemasukan, pengeluaran, dan mengelola
+                                berbagai akun keuangan.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Laravel</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-slide">
+
+                        <div class="project-image">
+                            <img src="foto/kaswarga.png" alt="Kaswarga project">
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">WEB PROJECT</span>
+
+                            <h3>Kaswarga</h3>
+
+                            <p>
+                                Platform pengelolaan keuangan RT/RW untuk
+                                membantu pencatatan transaksi dan meningkatkan
+                                transparansi pengelolaan kas warga.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>CSS</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <button class="slider-btn next"
+                    id="nextSlide"
+                    aria-label="Next project">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+            <div class="slider-indicators" id="sliderIndicators">
+
+                <button class="indicator active" aria-label="Project 1"></button>
+                <button class="indicator" aria-label="Project 2"></button>
+                <button class="indicator" aria-label="Project 3"></button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section container" id="skills">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">WHAT I WORK WITH</span>
+                <h2>Technical <span>Skills</span></h2>
+                <p>Teknologi, tools, dan kemampuan yang saya gunakan dalam pengembangan project.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card neumorphic reveal">
+
+                    <div class="skill-heading">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Programming</h3>
+                    </div>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>PHP</span>
+                        <span>SQL</span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card neumorphic reveal">
+
+                    <div class="skill-heading">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3>Framework & Tools</h3>
+                    </div>
+
+                    <div class="skill-tags">
+                        <span>Laravel</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Figma</span>
+                        <span>Postman</span>
+                        <span>VS Code</span>
+                    </div>
+
+                </article>
+
+
+                <article class="skill-card neumorphic reveal">
+
+                    <div class="skill-heading">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3>Soft Skills</h3>
+                    </div>
+
+                    <div class="skill-tags">
+                        <span>Problem Solving</span>
+                        <span>Teamwork</span>
+                        <span>Communication</span>
+                        <span>Time Management</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section container" id="contact">
+
+            <div class="contact-card neumorphic reveal">
+
+                <span class="eyebrow">LET'S CONNECT</span>
+
+                <h2>Have a project or opportunity in mind?</h2>
+
+                <p>
+                    Saya terbuka untuk berkolaborasi, bertukar ide,
+                    dan mendapatkan kesempatan untuk berkembang
+                    bersama tim profesional.
+                </p>
+
                 <a href="mailto:maulanahanif1167@email.com" class="btn btn-primary">
-                    <i class="fa-solid fa-paper-plane"></i> Contact Me
+                    Get In Touch
+                    <i class="fa-solid fa-arrow-right"></i>
                 </a>
 
-                <a href="https://github.com/Molll16" target="_blank" class="btn btn-outline">
-                    <i class="fa-brands fa-github"></i> GitHub
-                </a>
             </div>
 
-            <div class="social">
-                <a href="https://www.linkedin.com/in/maulana-hanif-66872031a/"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://instagram.com/ull.nip_"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://github.com/Molll16"><i class="fa-brands fa-github"></i></a>
-            </div>
-        </div>
+        </section>
 
-        <div class="profile-box">
-            <div class="profile-card reveal">
-                <div class="avatar"><img src="foto/me.jpeg" alt="MH"></div>
-                <h3>Maulana Hanif</h3>
-                <p>TRPL Student • IT </p>
+    </main>
 
-                <div class="mini-grid">
-                    <div class="mini">
-                        <span>Location</span>
-                        Batam
-                    </div>
 
-                    <div class="mini">
-                        <span>Projects</span>
-                        3+
-                    </div>
+    <!-- FOOTER -->
+    <footer class="footer">
 
-                    <div class="mini">
-                        <span>Status</span>
-                        Learning
-                    </div>
+        <div class="container footer-content">
 
-                    <div class="mini">
-                        <span>Focus</span>
-                        ALL IN
-                    </div>
-                </div>
-            </div>
-        </div>
+            <a href="#" class="logo">MH<span>.dev</span></a>
 
-    </section>
+            <p>© 2026 Maulana Hanif. Built with passion.</p>
 
-<section id="about">
-
-    <h2 class="section-title">About Me</h2>
-    <p class="section-sub">Sedikit tentang saya dan informasi singkat.</p>
-
-    <div class="about-grid">
-
-        <div class="panel reveal">
-            <p style="line-height:1.9;color:#cbd5e1;">
-                Saya memiliki minat besar dalam dunia software engineering, terutama
-                pengembangan website modern dan sistem informasi. Saya senang belajar
-                hal baru, membangun project nyata, dan meningkatkan kemampuan saya
-                setiap hari.
-            </p>
-        </div>
-
-        <div class="panel reveal">
-            <div class="info-list">
-
-                <div class="info">
-                    <span>Email</span>
-                    <span>maulanahanif1167@email.com</span>
-                </div>
-
-                <div class="info">
-                    <span>Address</span>
-                    <span>Batam, Kepulauan Riau, Indonesia</span>
-                </div>
-
-                <div class="info" onclick="toggleEdu()" style="cursor:pointer;">
-                    <span>Education <i class="fa-solid fa-sort-down"></i></span>
-                    <span>Politeknik Negeri Batam </i></span>
-                </div>
-
-                <div id="eduBox" style="display:none; padding:10px 0 14px 0; color:#cbd5e1; line-height:1.8;">
-                    • Politeknik Negeri Batam (2025 - Sekarang)<br>
-                    • SMAIT IMAM SYAFI'I (2022 - 2025)<br>
-                    • SMPIT IMAM SYAFI'I (2019 - 2022)
-                </div>
-
-                <div class="info">
-                    <span>Major</span>
-                    <span>TRPL</span>
-                </div>
-
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-    <section id="projects">
-    
-        <h2 class="section-title">Featured Projects</h2>
-        <p class="section-sub">Beberapa project terbaik yang pernah saya kerjakan.</p>
-    
-        <div class="project-slider">
-    
-            <button class="nav prev" onclick="changeSlide(-1)">
-                <i class="fa-solid fa-chevron-left"></i>
-            </button>
-    
-            <div class="slides">
-    
-                <div class="project-slide active">
-                    <img src="foto/CCSO.png" alt="Project 1">
-    
-                    <div class="slide-info">
-                        <span>PBL PROJECT</span>
-                        <h3>Security Dashboard</h3>
-                        <p>Dashboard monitoring keamanan berbasis Laravel untuk memantau aktivitas sistem secara realtime.
-                        </p>
-                    </div>
-                </div>
-    
-                <div class="project-slide">
-                    <img src="foto/moneytracker.png" alt="Project 2">
-    
-                    <div class="slide-info">
-                        <span>PERSONAL PROJECT</span>
-                        <h3>Money Tracker</h3>
-                        <p>Aplikasi pengelola pemasukan dan pengeluaran pribadi dengan UI modern dan clean.</p>
-                    </div>
-                </div>
-    
-                <div class="project-slide">
-                    <img src="foto/kaswarga.png" alt="Project 3">
-    
-                    <div class="slide-info">
-                        <span>WEB PROJECT</span>
-                        <h3>Kaswarga</h3>
-                        <p>Platform keuangan digital RT/RW untuk pencatatan transparan dan mudah digunakan.</p>
-                    </div>
-                </div>
-    
-            </div>
-    
-            <button class="nav next" onclick="changeSlide(1)">
-                <i class="fa-solid fa-chevron-right"></i>
-            </button>
-    
-        </div>
-    
-        <div class="dots">
-            <span class="dot active" onclick="goSlide(0)"></span>
-            <span class="dot" onclick="goSlide(1)"></span>
-            <span class="dot" onclick="goSlide(2)"></span>
-        </div>
-    
-    </section>
-
-    <section id="skills">
-
-        <h2 class="section-title">Skills</h2>
-        <p class="section-sub">Teknologi dan kemampuan yang saya kuasai.</p>
-
-        <div class="skill-wrap">
-
-            <div class="skill-box reveal">
-                <h3>Programming</h3>
-                <div class="tags">
-                    <div class="tag">HTML</div>
-                    <div class="tag">CSS</div>
-                    <div class="tag">JavaScript</div>
-                    <div class="tag">PHP</div>
-                    <div class="tag">SQL</div>
-                </div>
-            </div>
-
-            <div class="skill-box reveal">
-                <h3>Framework & Tools</h3>
-                <div class="tags">
-                    <div class="tag">Laravel</div>
-                    <div class="tag">Git</div>
-                    <div class="tag">GitHub</div>
-                    <div class="tag">Figma</div>
-                    <div class="tag">Postman</div>
-                    <div class="tag">VS Code</div>
-                </div>
-            </div>
-
-            <div class="skill-box reveal">
-                <h3>Soft Skills</h3>
-                <div class="tags">
-                    <div class="tag">Problem Solving</div>
-                    <div class="tag">Teamwork</div>
-                    <div class="tag">Communication</div>
-                    <div class="tag">Time Management</div>
-                </div>
-            </div>
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
 
         </div>
 
-    </section>
-
-    <footer>
-        © 2026 Maulana Hanif • Built with GitHub Pages
     </footer>
 
-<script>
-    const reveal = document.querySelectorAll('.reveal');
 
-    window.addEventListener('scroll', () => {
-        reveal.forEach(el => {
-            let top = el.getBoundingClientRect().top;
-            if (top < window.innerHeight - 80) {
-                el.classList.add('active');
-            }
-        });
-    });
-
-    /* CAROUSEL */
-    let current = 0;
-    const slides = document.querySelectorAll('.project-slide');
-    const dots = document.querySelectorAll('.dot');
-
-    function showSlide(index) {
-        slides.forEach(s => s.classList.remove('active'));
-        dots.forEach(d => d.classList.remove('active'));
-
-        slides[index].classList.add('active');
-        dots[index].classList.add('active');
-    }
-
-    function changeSlide(step) {
-        current += step;
-
-        if (current >= slides.length) current = 0;
-        if (current < 0) current = slides.length - 1;
-
-        showSlide(current);
-    }
-
-    function goSlide(index) {
-        current = index;
-        showSlide(current);
-    }
-
-    /* autoplay */
-    setInterval(() => {
-        changeSlide(1);
-    }, 5000);
-
-    /* TOGGLE EDUCATION */
-    function toggleEdu() {
-            let box = document.getElementById("eduBox");
-            box.style.display = box.style.display === "none" ? "block" : "none";
-        }
-</script>
+    <script src="script.js"></script>
 
 </body>
-
 </html>
